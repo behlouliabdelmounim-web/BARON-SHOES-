@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BARON SHOES</title>
+<title>BARON SHOES | الأحذية الفاخرة</title>
 <style>
 * {
     margin: 0;
@@ -17,6 +17,7 @@ body {
     color: #111;
 }
 
+/* --- الهيدر والقسم الرئيسي القديم --- */
 header {
     background-color: #000;
     padding: 25px 20px;
@@ -26,7 +27,7 @@ header {
 header h1 {
     color: #fff;
     font-size: 36px;
-    font-weight: 700;
+    font-weight: 900;
     letter-spacing: 2px;
 }
 
@@ -38,15 +39,16 @@ header p {
 
 .hero {
     background-color: #e5e5e5;
-    padding: 100px 20px;
+    padding: 80px 20px;
     text-align: center;
 }
 
 .hero h2 {
     font-size: 48px;
     font-weight: 900;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
     color: #000;
+    text-transform: uppercase;
 }
 
 .hero p {
@@ -55,12 +57,13 @@ header p {
     color: #333;
 }
 
+/* --- قسم المنتجات --- */
 .products {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
     gap: 20px;
     padding: 40px 20px;
-    background-color: #f5f5f5;
 }
 
 .product-card {
@@ -69,37 +72,203 @@ header p {
     border-radius: 8px;
     padding: 20px;
     text-align: center;
-    width: 250px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 300px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
 }
 
 .product-card img {
     width: 100%;
-    height: 200px;
+    height: 250px;
     object-fit: cover;
     border-radius: 4px;
     margin-bottom: 15px;
+    background-color: #f9f9f9;
 }
 
 .product-card h3 {
-    font-size: 20px;
+    font-size: 22px;
     margin-bottom: 10px;
     color: #111;
+    font-weight: 800;
 }
 
 .product-card p {
     font-size: 16px;
     color: #555;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
-.product-card .btn {
+.btn-solid {
     display: inline-block;
     background-color: #000;
     color: #fff;
-    padding: 10px 15px;
-    border-radius: 4px;
+    padding: 12px 24px;
+    border-radius: 25px;
     text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-solid:hover {
+    background-color: #333;
+}
+
+/* --- الأقسام الجديدة المستوحاة من نايك --- */
+
+.promo-banner {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.promo-banner.dark {
+    background-color: #111;
+    color: #fff;
+}
+
+.promo-banner.light {
+    background-color: #fff;
+    color: #111;
+}
+
+.promo-sub {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #888;
+}
+
+.promo-banner h2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.promo-banner p.desc {
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-outline {
+    display: inline-block;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background-color: #fff;
+    color: #111;
+}
+
+.features-split {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+.feature-box {
+    flex: 1;
+    min-width: 300px;
+    background-color: #f5f5f5;
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.feature-box h3 {
+    font-size: 28px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.feature-box p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* --- الفوتر (تذييل الصفحة) --- */
+.site-footer {
+    background-color: #111;
+    color: #fff;
+    padding: 60px 40px 20px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.footer-column h4 {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    color: #888;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #888;
+}
+
+.footer-bottom-links a {
+    color: #888;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.footer-bottom-links a:hover {
+    color: #fff;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #fff;
     font-weight: bold;
 }
 </style>
@@ -116,14 +285,94 @@ header p {
     <p>الأحذية الفاخرة مع التوصيل إلى جميع ولايات الجزائر</p>
 </section>
 
+<!-- قسم المنتجات -->
 <section class="products">
     <div class="product-card">
-        <img src="shoe-image-url.jpg" alt="اسم الحذاء">
-        <h3>اسم الحذاء</h3>
-        <p>السعر: 0,00 دج</p>
-        <a href="<a href="https://wa.me/213556420163" class="btn">اطلب عبر واتساب</a>" class="btn">اطلب عبر واتساب</a>
+        <!-- يمكنك وضع رابط صورة حقيقية هنا لاحقاً -->
+        <img src="https://via.placeholder.com/300x250?text=Shoe+Image" alt="اسم الحذاء">
+        <h3>Air Max VIP</h3>
+        <p>السعر: 14,500 دج</p>
+        <a href="https://wa.me/213556420163" class="btn-solid">اطلب عبر واتساب</a>
+    </div>
+    
+    <div class="product-card">
+        <img src="https://via.placeholder.com/300x250?text=Shoe+Image" alt="اسم الحذاء">
+        <h3>Evo Classic</h3>
+        <p>السعر: 12,000 دج</p>
+        <a href="https://wa.me/213556420163" class="btn-solid">اطلب عبر واتساب</a>
     </div>
 </section>
+
+<!-- قسم ترويجي 1 (مستوحى من Trouvez la chaussure) -->
+<section class="promo-banner dark">
+    <h2>اكتشف الحذاء المثالي لك</h2>
+    <p class="desc">تشكيلتنا الجديدة مصممة لتمنحك الراحة المطلقة والأناقة التي تبحث عنها في كل خطوة.</p>
+    <a href="https://wa.me/213556420163" class="btn-outline">تواصل مع خبير الأحذية</a>
+</section>
+
+<!-- قسم ترويجي 2 (مستوحى من VAPORMAX EVO) -->
+<section class="promo-banner light">
+    <p class="promo-sub">وصول في عرض أولي</p>
+    <h2>BARON EXCLUSIVE</h2>
+    <p class="desc">التطور الجديد في عالم الأحذية الفاخرة أصبح هنا. كن أول من يرتدي أحدث الموديلات العالمية.</p>
+    <a href="https://wa.me/213556420163" class="btn-solid">اطلب الآن</a>
+</section>
+
+<!-- قسم الخدمات (مستوحى من أقسام التطبيقات NTC و NRC) -->
+<section class="features-split">
+    <div class="feature-box">
+        <h3>توصيل سريع ومضمون</h3>
+        <p>نضمن لك وصول حذائك المفضل إلى باب منزلك في جميع ولايات الجزائر بكل سرعة، أمان، واحترافية.</p>
+        <a href="https://wa.me/213556420163" class="btn-solid">استفسر عن التوصيل</a>
+    </div>
+    <div class="feature-box">
+        <h3>لكل خطوة تخطوها</h3>
+        <p>فريقنا متواجد دائماً لتقديم أفضل النصائح ومساعدتك في اختيار المقاس والموديل المناسب لشخصيتك.</p>
+        <a href="https://wa.me/213556420163" class="btn-solid">تحدث معنا</a>
+    </div>
+</section>
+
+<!-- الفوتر -->
+<footer class="site-footer">
+    <div class="footer-links">
+        <div class="footer-column">
+            <h4>الموارد</h4>
+            <ul>
+                <li><a href="#">الكتالوج الجديد</a></li>
+                <li><a href="#">كيف تختار مقاسك</a></li>
+                <li><a href="#">العروض الخاصة</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>المساعدة</h4>
+            <ul>
+                <li><a href="#">حالة الطلب</a></li>
+                <li><a href="#">الشحن والتوصيل</a></li>
+                <li><a href="#">سياسة الاستبدال</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>الشركة</h4>
+            <ul>
+                <li><a href="#">من نحن</a></li>
+                <li><a href="https://wa.me/213556420163">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <div class="location">
+            📍 الجزائر
+        </div>
+        <div>
+            © 2026 BARON SHOES. جميع الحقوق محفوظة
+        </div>
+        <div class="footer-bottom-links">
+            <a href="#">شروط الاستخدام</a>
+            <a href="#">سياسة الخصوصية</a>
+        </div>
+    </div>
+</footer>
 
 </body>
 </html>
